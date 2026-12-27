@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#888"><canvas id="c"></canvas><script src="puntey.js"></script>
+<script>
+const cv=document.getElementById('c'),cx=cv.getContext('2d',{alpha:false});
+function size(W,H){cv.width=W;cv.height=H}
+function frame(story,t,q=.93){drawFrame(cx,cv.width,cv.height,story,t);return cv.toDataURL('image/jpeg',q).slice(23)}
+function png(){return cv.toDataURL('image/png').slice(22)}
+function cutout(sc,world){const s=resolve(sc),o=document.createElement('canvas');o.width=1000;o.height=1150;const c=o.getContext('2d');s.noShadow=true;c.translate(500,1110);c.scale(2,2);drawPuntey(c,s,world,1.2);return o.toDataURL('image/png').slice(22)}
+</script>
