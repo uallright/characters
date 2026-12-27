@@ -1,0 +1,29 @@
+{
+  "title": "It Was Just a Text",
+  "size": "16:9",
+  "fps": 24,
+  "scenes": [
+    { "dur": 3.5, "world": "white", "mood": "calm", "pose": "phone", "x": 0.5,
+      "bg": [{ "prop": "window", "x": 0.22 }, { "prop": "plant", "x": 0.82, "s": 1.2 }],
+      "caption": "One message, sent." },
+    { "dur": 3.5, "mood": "neutral", "pose": "phone", "x": 0.6, "zoom": [1, 1.06],
+      "bg": [{ "prop": "chat", "x": 0.25, "lines": ["me: still on for later?", "ok"] }],
+      "caption": "She wrote back: ok" },
+    { "dur": 4, "mood": "thinking", "x": 0.5, "to": { "mood": "worried", "tangle": 0.55 },
+      "bg": [{ "prop": "bed", "x": 0.16 }],
+      "words": ["just ok?", "no smiley", "is she angry?", "what did I do?"],
+      "caption": "Just ok?" },
+    { "dur": 5, "mood": "worried", "x": 0.42, "to": { "mood": "anxious", "tangle": 1 }, "at": 0.5, "over": 3, "zoom": [1, 1.08],
+      "bg": [{ "prop": "monster", "x": 0.74, "grow": 0.4, "growTo": 1.05 }],
+      "caption": "By midnight, two letters had become a disaster." },
+    { "dur": 3, "mood": "panic", "x": 0.42, "zoom": [1.08, 1.16],
+      "bg": [{ "prop": "monster", "x": 0.74, "grow": 1.05 }],
+      "words": ["she hates me", "", "it's over"] },
+    { "dur": 5, "mood": "anxious", "pose": "phone", "x": 0.6, "to": { "mood": "relieved" }, "at": 2, "over": 1.6,
+      "bg": [{ "prop": "chat", "x": 0.25, "lines": ["me: still on for later?", "ok", "sorry, was driving!", "can't wait :)"] }],
+      "caption": "\"Sorry, was driving!\"" },
+    { "dur": 4.5, "mood": "happy", "x": 0.5, "scale": 0.96,
+      "bg": [{ "prop": "person", "x": 0.2, "mood": "worried", "seed": 2, "s": 0.8 }, { "prop": "person", "x": 0.8, "mood": "thinking", "seed": 3, "s": 0.8 }],
+      "caption": "What does your mind do with a short reply?" }
+  ]
+}
